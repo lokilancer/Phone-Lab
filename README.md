@@ -1,3 +1,5 @@
+<p align="center"><img src="https://raw.githubusercontent.com/lokilancer/TMMV-ROBOTICS/main/assets/loki-lancer-horse.svg" width="112" alt="Loki Lancer blue horse logo"></p>
+
 <p align="center">
   <img src="logo.svg" width="96" alt="Phone Lab logo">
 </p>
@@ -54,3 +56,7 @@ Chrome on Android supports everything. Other Android browsers support most check
 Camera, microphone, location and motion checks ask for permission and never record or upload anything. The only network use is the Network speed and Connection stability checks, which talk to Cloudflare's speed servers when you press Start.
 
 MIT License
+
+---
+
+<p align="center">Made by <strong>Loki Lancer</strong></p>
