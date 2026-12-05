@@ -104,3 +104,73 @@ select,input[type=text]{background:#182438;border-color:#39475f;color:#e9eff9;bo
 .tabs button.active{color:#b5a5ff}
 #tour{background:#151e30;border-color:#7465c4}
 #ttX{background:#a18bff;color:#100d20}
+
+
+/* ==========================================================
+   FUTURISTIC TECH THEME — shared look with TMMV Robotics
+   Night = dark navy + cyan/violet. Day = cool light variant.
+   ========================================================== */
+@property --ang{syntax:"<angle>";initial-value:0deg;inherits:false}
+:root{color-scheme:dark;--bg:#060a16;--pine:#0b1224;--contour:#1d2c4a;--ink:#e8f1ff;--sand:#a5f3fc;--mute:#93a4c2;--flare:#22d3ee;--moss:#34e0a1;--bad:#ff7a8a;
+  --panel:rgba(9,16,33,.9);--padbg:#0a1428;--okbg:#0b3b3a;--nobg:#2c1c36;--warnbg:#33274a;--docp:#9fb2d2;--navink:#9fb2d2;--topo:none;
+  --card:#0e1730;--card2:#0a1226;--accent2:#8b6bff;--glow:#22d3ee40;--hd:"Chakra Petch","Bahnschrift","Segoe UI",system-ui,sans-serif}
+[data-theme=day]{color-scheme:light;--bg:#eef3fa;--pine:#e1eaf6;--contour:#c9d6e8;--ink:#0b1424;--sand:#0b6f90;--mute:#4b5b74;--flare:#0b8fb8;--moss:#0f9a6b;--bad:#c4263a;
+  --panel:rgba(255,255,255,.9);--padbg:#f5f9ff;--okbg:#d3f3e8;--nobg:#e8edf6;--warnbg:#efe6ff;--docp:#3a4a62;--navink:#33425a;--topo:none;
+  --card:#ffffff;--card2:#f1f6fd;--glow:#0b8fb833}
+body{background-color:var(--bg);background-image:radial-gradient(800px 520px at 85% -8%,#22d3ee1f,transparent 60%),radial-gradient(760px 520px at -6% 45%,#8b6bff1c,transparent 60%),linear-gradient(#22d3ee0a 1px,transparent 1px),linear-gradient(90deg,#22d3ee0a 1px,transparent 1px);background-size:auto,auto,44px 44px,44px 44px;background-attachment:fixed}
+[data-theme=day] body{background-image:radial-gradient(800px 520px at 85% -8%,#22d3ee26,transparent 60%),radial-gradient(760px 520px at -6% 45%,#8b6bff1f,transparent 60%),linear-gradient(#0b8fb80d 1px,transparent 1px),linear-gradient(90deg,#0b8fb80d 1px,transparent 1px)}
+::selection{background:#22d3ee;color:#03101a}
+
+/* chrome */
+#banner,[data-theme=day] #banner{background:linear-gradient(90deg,#0a3a52,#2a1b6b);color:#e8f1ff;border-bottom:1px solid #22d3ee40}
+aside,.top,.tabs{background:var(--panel);border-color:var(--contour);backdrop-filter:blur(14px);box-shadow:0 12px 40px -18px #000a}
+aside{box-shadow:0 0 0 1px #22d3ee14,0 20px 60px -30px #22d3ee55}
+.top{box-shadow:0 1px 30px #22d3ee14}
+.brand,.top{font-family:var(--hd);letter-spacing:1px}
+.brand img,.top img{box-shadow:0 0 22px #22d3ee55}
+nav button{color:var(--navink);border-radius:10px}
+nav button:hover{background:#22d3ee14;color:var(--ink)}
+nav button.active{background:linear-gradient(90deg,#22d3ee1f,#8b6bff12);color:var(--ink);box-shadow:inset 3px 0 0 #22d3ee,0 0 24px -8px #22d3ee66}
+nav button.active svg,.tabs button.active{color:#22d3ee;stroke:#22d3ee}
+.tabs button.active{color:var(--flare)}
+[data-theme=day] nav button.active svg{stroke:#0b8fb8}
+.icon,#themeBtn{color:var(--sand)}
+.icon:hover{box-shadow:0 0 16px var(--glow);border-color:var(--flare)}
+
+/* type */
+h1,h2,.doc h3,.card h2,.summit h2{font-family:var(--hd);letter-spacing:-.5px}
+h1{text-transform:uppercase;letter-spacing:-1.5px}
+.hero h1,main>h1,h1{background:linear-gradient(100deg,var(--ink) 20%,#22d3ee 70%,#8b6bff);-webkit-background-clip:text;background-clip:text;color:transparent}
+[data-theme=day] h1{background:linear-gradient(100deg,#0b1424 25%,#0b8fb8 75%,#6a4bff);-webkit-background-clip:text;background-clip:text}
+.sub,.hint{color:var(--mute)}
+
+/* panels / cards */
+.hero{border:1.5px solid transparent;border-radius:20px;background:linear-gradient(120deg,#0c1731f2,#0a1226f2) padding-box,conic-gradient(from var(--ang),#22d3ee,#8b6bff 30%,#ff4fa3 48%,#22d3ee00 62%,#22d3ee) border-box;animation:spin-ang 9s linear infinite;box-shadow:0 30px 90px -34px #22d3ee66;color:#e8f1ff}
+.hero h1{background:linear-gradient(100deg,#fff 20%,#22d3ee 70%,#8b6bff);-webkit-background-clip:text;background-clip:text}
+.hero .sub,.hero .hint{color:#a9b9d6}
+.hero:after{background:radial-gradient(circle at 77% 45%,#22d3ee22,transparent 38%)}
+@keyframes spin-ang{to{--ang:360deg}}
+.compass{filter:drop-shadow(0 0 22px #22d3ee55)}
+.devcard,.status,.speed div,.card,.kv li,.meter,.graph,.chip{background:linear-gradient(165deg,var(--card),var(--card2));border:1px solid var(--contour);border-radius:16px;box-shadow:0 12px 40px -22px #000a}
+.kv li{border-radius:0;box-shadow:none;background:none;border-width:0 0 1px}
+.card,.devcard{backdrop-filter:blur(8px)}
+.tiles button{background:linear-gradient(165deg,var(--card),var(--card2));border:1px solid var(--contour);border-radius:14px;color:var(--ink);transition:transform .2s,border-color .2s,box-shadow .2s}
+.tiles button:hover{border-color:#22d3ee;transform:translateY(-4px);box-shadow:0 18px 40px -18px #22d3ee77}
+.tiles button.done{border-color:var(--moss)}
+.speed b,.stats b{color:#22d3ee;font-family:var(--hd);text-shadow:0 0 18px #22d3ee55}
+[data-theme=day] .speed b,[data-theme=day] .stats b{color:#0b8fb8;text-shadow:none}
+
+/* controls */
+button.ghost,.btn,.btn.ghost{border-radius:6px;font-family:var(--hd);letter-spacing:1px;text-transform:uppercase;font-size:.84rem}
+button.ghost,.btn:not(.ghost){background:#22d3ee;color:#03101a;border:0;box-shadow:0 0 24px var(--glow);clip-path:polygon(0 0,calc(100% - 10px) 0,100% 10px,100% 100%,10px 100%,0 calc(100% - 10px))}
+[data-theme=day] button.ghost,[data-theme=day] .btn:not(.ghost){background:#0b8fb8;color:#fff}
+button.ghost:hover:not(:disabled){background:#22d3ee;color:#03101a;filter:brightness(1.1);box-shadow:0 0 36px #22d3ee}
+[data-theme=day] button.ghost:hover:not(:disabled){background:#0b8fb8;color:#fff}
+.btn.ghost{background:transparent;color:var(--flare);border:1px solid var(--flare);clip-path:none;box-shadow:none}
+select,input[type=text],input[type=number],input[type=range]{background:var(--card2);border:1px solid var(--contour);color:var(--ink);border-radius:10px}
+select:focus,input:focus{border-color:#22d3ee;box-shadow:0 0 0 3px #22d3ee33;outline:0}
+.prog{background:var(--card2);border:1px solid var(--contour)}
+#progBar{background:linear-gradient(90deg,#22d3ee,#8b6bff);box-shadow:0 0 16px #22d3ee88}
+.meter div{background:linear-gradient(90deg,#34e0a1,#22d3ee,#8b6bff)}
+#tour{background:var(--card);border-color:#22d3ee88;box-shadow:0 0 40px -10px #22d3ee66}
+@media(prefers-reduced-motion:reduce){.hero{animation:none}}
